@@ -1,4 +1,3 @@
-[![Build Status](https://travis-ci.org/airbnb/kafkat.png?branch=master)](https://travis-ci.org/airbnb/kafkat)
 
 kafkat
 ======
